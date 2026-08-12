@@ -1,5 +1,11 @@
 # @ai-sdk/gateway
 
+## 3.0.171
+
+### Patch Changes
+
+- 18b0965: Serialize structured Gateway error responses in nested API call error messages.
+
 ## 3.0.170
 
 ### Patch Changes
